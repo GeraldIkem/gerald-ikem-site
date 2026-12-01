@@ -79,11 +79,11 @@ test('leads with the name, the role and a way to get in touch', async ({ page })
     await expect(story).toHaveClass(/is-live/);
     const springBoot = story.locator('.chip', { hasText: 'Spring Boot' });
     await expect(springBoot).toBeHidden();
-    const payaza = story.locator('[data-step]').filter({ hasText: 'Backend engineer' });
+    const payaza = story.locator('[data-step]').filter({ hasText: 'Software engineer' });
     await payaza.evaluate((el) => el.scrollIntoView({ block: 'center' }));
     await expect(springBoot).toBeVisible();
     await expect(story.locator('[data-year]')).toHaveText('Nov 2025');
-    await payaza.getByRole('link', { name: 'Backend engineer' }).click();
+    await payaza.getByRole('link', { name: 'Software engineer' }).click();
     await expect(page).toHaveURL(/#payaza$/);
     await expect(page.locator('#payaza')).toBeInViewport();
   });

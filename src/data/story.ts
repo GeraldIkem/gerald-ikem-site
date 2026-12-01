@@ -156,7 +156,7 @@ export const milestones: Milestone[] = [
     link: '#payaza',
     ...orgOf('payaza'),
     date: '2025-11',
-    title: 'Backend engineer',
+    title: 'Software engineer',
     where: 'Payaza',
     summary: 'Java services for a payments platform: checkout, foreign-exchange rates, onboarding and back-office security.',
     skills: ['Java', 'Spring Boot', 'Spring Security', 'Hibernate (JPA)', 'PostgreSQL', 'Redis', 'Docker', 'Kubernetes', 'AWS', 'GitHub Actions', 'JUnit 5'],

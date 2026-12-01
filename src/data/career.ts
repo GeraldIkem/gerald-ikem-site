@@ -30,7 +30,7 @@ export const stints: Stint[] = [
     id: 'payaza',
     track: 'work',
     org: 'Payaza',
-    role: 'Backend engineer',
+    role: 'Software engineer',
     short: 'Payaza',
     start: '2025-11',
     logo: payazaLogo,
